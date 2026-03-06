@@ -1,0 +1,26 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('01plan') {
+            steps {
+                echo 'Planning'
+            }
+        }
+                stage('02plan') {
+            steps {
+                echo 'Planning'
+            }
+        }
+                stage('03plan') {
+            steps {
+                echo 'Planning'
+            }
+        }
+                stage('04plan') {
+            steps {
+                echo 'Planning'
+            }
+        }
+    }
+}
